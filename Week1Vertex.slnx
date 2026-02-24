@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Week1Vertex/Week1Vertex.vcxproj" Id="47288dad-c5a5-4abc-9a9d-d6f4af8e670e" />
+  <Project Path="Week2_GDP/Week2_GDP.vcxproj" Id="af4a78a8-696c-4d8e-8cce-af049e08ee7b" />
+</Solution>
